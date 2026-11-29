@@ -195,7 +195,7 @@ footer{max-width:1400px;margin:0 auto;padding:10px 16px 30px;color:var(--mut);fo
 <body>
 <header class="top">
   <h1>VI Конгресс молодых учёных · 2–4 декабря 2026</h1>
-  <div class="sub">КВЦ «Экспофорум», Санкт-Петербург · программа снята с сайта <a href="https://конгресс.наука.рф/programme/" target="_blank" rel="noopener">конгресс.наука.рф</a> 29.11.2026, 23:05 мск; расписание может меняться, перед выходом сверяйтесь с сайтом</div>
+  <div class="sub">КВЦ «Экспофорум», Санкт-Петербург · <b>неофициальная версия</b>, собрана по данным сайта <a href="https://конгресс.наука.рф/programme/" target="_blank" rel="noopener">конгресс.наука.рф</a> 29.11.2026, 23:05 мск для удобства просмотра; при расхождениях ориентируйтесь на официальную программу</div>
 </header>
 <nav class="static-nav">Разделы: <a href="#p-business">Деловая</a> · <a href="#p-stands">На стендах</a> · <a href="#p-evening">Вечерняя</a> · <a href="#p-cultural">Культурная</a> · <a href="#p-sport">Спортивная</a></nav>
 
@@ -222,7 +222,8 @@ footer{max-width:1400px;margin:0 auto;padding:10px 16px 30px;color:var(--mut);fo
 <footer>
   <div class="legend">Направления деловой программы: <span class="chip th" style="--c:#2563eb">Большие вызовы</span><span class="chip th" style="--c:#059669">Платформа развития</span><span class="chip th" style="--c:#0891b2">Наука без границ</span><span class="chip th" style="--c:#7c3aed">Инициативы Десятилетия</span><span class="chip th" style="--c:#d97706">Координационный совет</span><span class="chip th" style="--c:#db2777">Траектория успеха</span><span class="chip th" style="--c:#65a30d">Школа РНФ</span><span class="chip th" style="--c:#0d9488">Диалог с фондами</span><span class="chip th" style="--c:#dc2626">Первые лица</span></div>
   <p>Как пользоваться: кнопки сверху переключают программу и день; в сетке колонки — залы, по вертикали — время, всё, что стоит на одном уровне, идёт одновременно; клик по сессии открывает участников, описание, место на карте и что идёт параллельно; ☆ добавляет сессию в «Мой план», там же видны пересечения. Отметки хранятся в этом браузере на этом устройстве</p>
-  <p>Вечерняя программа перенесена из PDF организаторов, описания к ней пересказаны кратко. Карта площадки — с сайта конгресса</p>
+  <p>Неофициальная версия программы. Расписание может меняться, при расхождениях ориентируйтесь на <a href="https://конгресс.наука.рф/programme/" target="_blank" rel="noopener">официальную программу на сайте конгресса</a>. Вечерняя программа перенесена из PDF организаторов, описания к ней пересказаны кратко</p>
+  <p>Материалы программы и карта площадки принадлежат организаторам конгресса</p>
 </footer>
 
 <div class="modal" id="modal"><div class="mbox" id="mbox"><button class="mx" id="mx" aria-label="Закрыть">×</button><div id="mcontent"></div></div></div>
@@ -570,7 +571,7 @@ function buildPrint(pw, pf){
   let style = document.getElementById('pageStyle');
   if (!style){ style = document.createElement('style'); style.id = 'pageStyle'; document.head.appendChild(style) }
   style.textContent = `@page{size:A4 ${landscape ? 'landscape' : 'portrait'};margin:${landscape ? '6mm' : '12mm 12mm 14mm'}}`;
-  const head = `<h1>VI Конгресс молодых учёных · ${esc(title)}</h1><div class="pmeta">По сайту конгресс.наука.рф на 29.11.2026, 23:05 мск · ★ — в моём плане</div>`;
+  const head = `<h1>VI Конгресс молодых учёных · ${esc(title)}</h1><div class="pmeta">Неофициальная версия по данным сайта конгресс.наука.рф на 29.11.2026, 23:05 мск; при расхождениях ориентируйтесь на официальную программу · ★ — в моём плане</div>`;
   days.forEach((d, i) => {
     const dx = xs.filter(x => x.d === d);
     html += `<div class="pday">${i === 0 ? head : ''}<h2>${DATA.dayLabels[d]}</h2>`;
